@@ -1,0 +1,17 @@
+rules_version = '2';
+
+// Okuma Rafım - Cloud Firestore Güvenlik Kuralları
+// Her kullanıcı yalnızca kendi profil belgesini okuyabilir ve güncelleyebilir.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /kullanicilar/{userId} {
+      allow read, create, update: if request.auth != null && request.auth.uid == userId;
+      allow delete: if false;
+    }
+
+    match /kitaplar/{kitapId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+  }
+}

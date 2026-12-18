@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle shadow under shelf -->
+    <path
+        android:fillColor="#332B1E17"
+        android:pathData="M26,75.5 h56 a2.5,2.5 0 0 1 0,5 h-56 a2.5,2.5 0 0 1 0,-5 z" />
+
+    <!-- Book outer cover (warm dark espresso) -->
+    <path
+        android:fillColor="#2B1E17"
+        android:pathData="M26,35 C26,32.8 27.8,31 30,31 H51.5 C52.8,31 53.5,31.8 54,32.8 C54.5,31.8 55.2,31 56.5,31 H78 C80.2,31 82,32.8 82,35 V68 C82,69.7 80.7,71 79,71 H29 C27.3,71 26,69.7 26,68 Z" />
+
+    <!-- Left open page -->
+    <path
+        android:fillColor="#FAF6F0"
+        android:pathData="M29,35.5 C29,34.4 29.9,33.5 31,33.5 H49 C51.5,33.5 53,35 53,37.2 V67.5 H31 C29.9,67.5 29,66.6 29,65.5 Z" />
+
+    <!-- Right open page -->
+    <path
+        android:fillColor="#FFFDF9"
+        android:pathData="M55,37.2 C55,35 56.5,33.5 59,33.5 H77 C78.1,33.5 79,34.4 79,35.5 V65.5 C79,66.6 78.1,67.5 77,67.5 H55 Z" />
+
+    <!-- Decorative text lines on left page -->
+    <path
+        android:fillColor="#D9C8B8"
+        android:pathData="M34,42 h14 a1.2,1.2 0 0 1 0,2.4 h-14 a1.2,1.2 0 0 1 0,-2.4 z" />
+    <path
+        android:fillColor="#D9C8B8"
+        android:pathData="M34,48 h14 a1.2,1.2 0 0 1 0,2.4 h-14 a1.2,1.2 0 0 1 0,-2.4 z" />
+    <path
+        android:fillColor="#D9C8B8"
+        android:pathData="M34,54 h10 a1.2,1.2 0 0 1 0,2.4 h-10 a1.2,1.2 0 0 1 0,-2.4 z" />
+
+    <!-- Golden ribbon bookmark on right page -->
+    <path
+        android:fillColor="#E2AC4F"
+        android:pathData="M64,33.5 H72.5 V56 L68.25,52.2 L64,56 Z" />
+
+    <!-- Subtle lines below bookmark on right page -->
+    <path
+        android:fillColor="#D9C8B8"
+        android:pathData="M59,60 h15 a1.2,1.2 0 0 1 0,2.4 h-15 a1.2,1.2 0 0 1 0,-2.4 z" />
+
+    <!-- Wooden reading shelf bar -->
+    <path
+        android:fillColor="#E2AC4F"
+        android:pathData="M24,72 h60 a3,3 0 0 1 0,6 h-60 a3,3 0 0 1 0,-6 z" />
+
+    <!-- Shelf highlight edge -->
+    <path
+        android:fillColor="#F4D38B"
+        android:pathData="M26,72.6 h56 a0.8,0.8 0 0 1 0,1.6 h-56 a0.8,0.8 0 0 1 0,-1.6 z" />
+</vector>
