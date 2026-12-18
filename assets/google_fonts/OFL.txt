@@ -1,0 +1,7 @@
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+
+Nunito - Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+Merriweather - Copyright 2016 The Merriweather Project Authors (https://github.com/SorkinType/Merriweather)
+
+Licensed under the SIL Open Font License, Version 1.1.
+Available at: https://scripts.sil.org/OFL
